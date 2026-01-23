@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>this.Fin Portofolio</title>
+		<!-- 👇 css code file 👇 -->
+		<link rel="stylesheet" href="./src/style/global.css" />
+	</head>
+	<body>
+		<!-- auto responsive navigation bar -->
+		<nav id="navbar" class="navibar">
+			<div class="logo">
+				<img src="./src/assets/images/logo.png" alt="Logo" />
+			</div>
+			<div class="nav-links">
+				<a href="#home" class="active">Home</a>
+				<a href="#about">About</a>
+				<a href="#skills">Skills</a>
+				<a href="#projects">Projects</a>
+				<a href="#contact">Contact</a>
+			</div>
+			<a
+				href="javascript:void(0);"
+				class="icon"
+				onclick="showMobileNav()"
+			>
+				<span class="nav-icon">☰</span>
+			</a>
+		</nav>
+
+		<!-- Hero Section -->
+		<section id="home" class="hero">
+			<div class="hero-content">
+				<h1>Hi, I'm <span class="highlight">ALFIN BUDIYANTO</span></h1>
+				<h2>Full Stack Developer</h2>
+				<p>
+					Backend-focused full-stack developer specializing in
+					building robust, scalable server-side solutions. I turn
+					complex technical challenges into clean, efficient code
+					using Node.js, REST APIs, and modern development practices.
+					With 35+ completed projects and a passion for
+					problem-solving, I deliver maintainable applications that
+					drive real business value. Let's build something exceptional
+					together.
+				</p>
+				<a href="#contact" class="btn">Get In Touch</a>
+			</div>
+			<div class="hero-image">
+				<img
+					src="./src/assets/images/its_me.jpeg"
+					alt="Profile Picture"
+				/>
+			</div>
+		</section>
+
+		<!-- About Section -->
+		<section id="about" class="about">
+			<div class="container">
+				<h2>About Me</h2>
+				<p>
+					I'm Alfin Budiyanto, a passionate developer and student
+					dedicated to building innovative web solutions and
+					continuously expanding my technical expertise. With a strong
+					foundation in backend development using Node.js and
+					JavaScript, I've successfully completed over 35 projects
+					that showcase my journey from learning fundamental concepts
+					to building fully functional applications. My experience
+					spans REST API development, full-stack web applications, and
+					creative frontend projects including websites for cafes and
+					sound systems. I thrive on turning ideas into reality
+					through clean, efficient code and am always eager to take on
+					new challenges that push my skills further.
+				</p>
+				<hr />
+				<div class="about-content">
+					<div class="about-text">
+						<p>
+							Currently pursuing my studies at STMIK El Rahma
+							Yogyakarta, I've invested over 2 years honing my
+							development skills through practical, real-world
+							projects. My approach combines academic knowledge
+							with hands-on experience, allowing me to understand
+							not just how to code, but why certain solutions work
+							best. I specialize in backend architecture and API
+							design, ensuring that the systems I build are
+							scalable, maintainable, and built to last. As a
+							collaborative team player and quick learner, I'm
+							excited to contribute my technical skills and fresh
+							perspective to innovative development teams that
+							value quality code and creative problem-solving.
+						</p>
+					</div>
+					<div class="about-stats">
+						<div class="stat">
+							<h3>35+</h3>
+							<p>Projects Completed</p>
+						</div>
+						<div class="stat">
+							<h3>2+</h3>
+							<p>Years Experience</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Skills Section -->
+		<section id="skills" class="skills">
+			<div class="container">
+				<h2>My Skills</h2>
+				<div class="skills-grid">
+					<div class="skill">
+						<span class="skill-icon">🟢</span>
+						<h3>Node.js & Express.js</h3>
+						<p>Advanced</p>
+					</div>
+					<div class="skill">
+						<span class="skill-icon">🟨</span>
+						<h3>JavaScript (ES6+)</h3>
+						<p>Advanced</p>
+					</div>
+					<div class="skill">
+						<span class="skill-icon">🖥️</span>
+						<h3>REST API Development</h3>
+						<p>Advanced</p>
+					</div>
+					<div class="skill">
+						<span class="skill-icon">🗄️</span>
+						<h3>MySQL</h3>
+						<p>Intermediate</p>
+					</div>
+					<div class="skill">
+						<span class="skill-icon">🗄️</span>
+						<h3>MongoDB</h3>
+						<p>Intermediate</p>
+					</div>
+					<div class="skill">
+						<span class="skill-icon">🟧</span>
+						<h3>HTML5 & CSS3</h3>
+						<p>Advanced</p>
+					</div>
+					<div class="skill">
+						<span class="skill-icon">🐙</span>
+						<h3>Git & GitHub</h3>
+						<p>Intermediate</p>
+					</div>
+					<div class="skill">
+						<span class="skill-icon">⚙️</span>
+						<h3>Prisma</h3>
+						<p>ORM Tool</p>
+					</div>
+					<div class="skill">
+						<span class="skill-icon">🗄️</span>
+						<h3>Database Design</h3>
+						<p>Schema, Optimization</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Projects Section -->
+		<section id="projects" class="projects">
+			<div class="container">
+				<h2>My Projects</h2>
+				<div class="projects-grid">
+					<div class="project">
+						<span class="project-icon">🟢</span>
+						<h3>Node.js Backend API</h3>
+						<p>
+							A comprehensive REST API built following
+							professional development practices. Features
+							complete CRUD operations, clean architecture, and
+							scalable backend structure using Node.js and
+							Express.js.
+						</p>
+						<a href="#" class="btn">View Project</a>
+					</div>
+					<div class="project">
+						<span class="project-icon">👥</span>
+						<h3>Contact Management System</h3>
+						<p>
+							Full-stack web application for organizing and
+							managing contacts. Implements data persistence,
+							intuitive user interface, and seamless CRUD
+							functionality for efficient contact organization.
+						</p>
+						<a href="#" class="btn">View Project</a>
+					</div>
+					<div class="project">
+						<span class="project-icon">☕</span>
+						<h3>Cafe Alfin Website</h3>
+						<p>
+							Modern, responsive website designed for a coffee
+							shop business. Features attractive UI/UX,
+							mobile-optimized design, and engaging interface to
+							showcase menu items and enhance customer experience.
+						</p>
+						<a href="#" class="btn">View Project</a>
+					</div>
+					<div class="project">
+						<span class="project-icon">🔊</span>
+						<h3>Sonia Sound System</h3>
+						<p>
+							Professional business website for sound system
+							rental services. Clean, user-friendly interface
+							highlighting service offerings and business
+							information with responsive design.
+						</p>
+						<a href="#" class="btn">View Project</a>
+					</div>
+					<div class="project">
+						<span class="project-icon">💻</span>
+						<h3>REST API Development</h3>
+						<p>
+							RESTful API architecture implementing proper HTTP
+							methods, status codes, and endpoint structure.
+							Demonstrates understanding of API design principles
+							and scalable backend development.
+						</p>
+						<a href="#" class="btn">View Project</a>
+					</div>
+					<div class="project">
+						<span class="project-icon">🟨</span>
+						<h3>JavaScript Backend System</h3>
+						<p>
+							Comprehensive backend application showcasing modern
+							Node.js patterns, server-side routing, and efficient
+							data handling following industry best practices.
+						</p>
+						<a href="#" class="btn">View Project</a>
+					</div>
+					<div class="project">
+						<span class="project-icon">🎬</span>
+						<h3>FINN-AnimeList</h3>
+						<p>
+							Full-stack anime list management application
+							featuring RESTful API integration, dynamic search
+							functionality, and comprehensive anime database.
+							Implements responsive design for seamless browsing
+							across devices with real-time data updates and user
+							authentication.
+						</p>
+						<a href="#" class="btn">View Project</a>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Contact Section -->
+		<section id="contact" class="contact">
+			<div class="container">
+				<h2>Contact Me</h2>
+				<p>Let's work together!</p>
+				<div class="contact-info">
+					<div class="contact-item">
+						<span class="contact-icon">✉️</span>
+						<p>your.email@example.com</p>
+					</div>
+					<div class="contact-item">
+						<span class="contact-icon">📞</span>
+						<p>+1 (123) 456-7890</p>
+					</div>
+					<div class="contact-item">
+						<span class="contact-icon">📍</span>
+						<p>Your City, Country</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Footer -->
+		<footer class="footer">
+			<div class="container">
+				<div class="footer-content">
+					<div class="footer-logo">
+						<img
+							src="./src/assets/images/logo.png"
+							alt="Alfin Logo"
+						/>
+						<h3>Alfin Budiyanto</h3>
+						<p>Full Stack Developer</p>
+					</div>
+					<div class="footer-links">
+						<h4>Quick Links</h4>
+						<ul>
+							<li><a href="#home">Home</a></li>
+							<li><a href="#about">About</a></li>
+							<li><a href="#skills">Skills</a></li>
+							<li><a href="#projects">Projects</a></li>
+							<li><a href="#contact">Contact</a></li>
+						</ul>
+					</div>
+					<div class="footer-social">
+						<h4>Connect With Me</h4>
+						<div class="social-links">
+							<a href="#" title="GitHub"
+								><span class="social-icon">🐙</span></a
+							>
+							<a href="#" title="LinkedIn"
+								><span class="social-icon">💼</span></a
+							>
+							<a href="#" title="Twitter"
+								><span class="social-icon">🐦</span></a
+							>
+							<a href="#" title="Email"
+								><span class="social-icon">✉️</span></a
+							>
+						</div>
+					</div>
+				</div>
+				<div class="footer-bottom">
+					<p>&copy; 2026 Alfin Budiyanto. All rights reserved.</p>
+					<p>Built with ❤️ using HTML, CSS & JavaScript</p>
+				</div>
+			</div>
+		</footer>
+
+		<!-- 👇 javascript code file 👇 -->
+		<script src="./src/js/index.js"></script>
+	</body>
+</html>
