@@ -1,0 +1,45 @@
+/* Page-specific styles for pages/*.html */
+@import "./global.css";
+
+main.page-content {
+	max-width: 900px;
+	margin: 40px auto;
+	padding: 32px;
+	background: linear-gradient(
+		145deg,
+		rgba(255, 255, 255, 0.03),
+		rgba(255, 255, 255, 0.02)
+	);
+	border-radius: 12px;
+	border: 1px solid rgba(255, 255, 255, 0.06);
+	box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+}
+
+main.page-content h1 {
+	color: var(--secondary);
+	margin-bottom: 12px;
+}
+
+main.page-content p {
+	color: var(--light);
+	font-size: 1.05rem;
+	line-height: 1.7;
+}
+
+.back-link {
+	display: inline-block;
+	margin-top: 18px;
+	color: var(--primary);
+	text-decoration: none;
+	font-weight: 600;
+}
+
+.back-link:hover {
+	color: var(--secondary);
+	text-decoration: underline;
+}
+
+/* ensure contact icon and text align nicely on the individual pages */
+.contact-strong {
+	color: var(--primary);
+}

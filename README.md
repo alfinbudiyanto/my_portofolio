@@ -15,6 +15,8 @@ A modern, responsive developer portfolio website showcasing full-stack developme
 - **Contact Section**: Contact information and social links
 - **Footer**: Branding, quick links, and social media
 
+- **Dedicated Contact Pages**: Separate pages under `pages/` for email, phone, and city with a small page-specific stylesheet (`src/style/pages.css`).
+
 ## 🛠️ Technologies Used
 
 - **HTML5**: Semantic markup and structure
@@ -56,16 +58,17 @@ A modern, responsive developer portfolio website showcasing full-stack developme
 
 ```
 my_portofolio/
-├── index.html              # Main portfolio page
-├── pages/                  # Additional pages (if any)
+├── index.html                      # Main portfolio page
+├── pages/                          # Dedicated simple pages (email, phone, city)
 ├── src/
 │   ├── assets/
-│   │   └── images/         # Logo and profile images
+│   │   └── images/                 # Logo and profile images
 │   ├── js/
-│   │   └── index.js        # JavaScript functionality
+│   │   └── index.js                # JavaScript functionality
 │   └── style/
-│       └── global.css      # Main stylesheet
-└── README.md               # This file
+│       ├── global.css              # Main stylesheet
+│       └── pages.css               # Page-specific styles for files in `pages/`
+└── README.md                       # This file
 ```
 
 ## 🎨 Customization
